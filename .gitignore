@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+tmp/
+memory/
+HEARTBEAT.md
+AGENTS.md
+TOOLS.md
+SOUL.md
+USER.md
+IDENTITY.md
+MEMORY.md
+ORTSTAXE_*.md
+.oxt*
